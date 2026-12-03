@@ -1,0 +1,217 @@
+/* =========================================
+   1. Base Reset & Overall Spacing
+   ========================================= */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #f8fafc;
+  color: #1e293b;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  line-height: 1.6;
+  padding: 24px 16px;
+}
+
+header,
+main,
+footer {
+  max-width: 840px;
+  margin: 0 auto 28px auto;
+}
+
+section {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+/* =========================================
+   2. Headings, Body Text, Lists & Links
+   ========================================= */
+h1 {
+  font-size: 2.25rem;
+  color: #0f172a;
+  margin-bottom: 8px;
+}
+
+h2 {
+  font-size: 1.5rem;
+  color: #0f172a;
+  margin-bottom: 14px;
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 6px;
+}
+
+h3 {
+  font-size: 1.25rem;
+  color: #0f172a;
+  margin-bottom: 8px;
+}
+
+p {
+  margin-bottom: 14px;
+}
+
+/* Navigation List & Links */
+nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 16px;
+  padding: 12px 16px;
+  background-color: #0f172a;
+  border-radius: 8px;
+}
+
+nav a {
+  color: #f8fafc;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+nav a:hover {
+  color: #38bdf8;
+  text-decoration: underline;
+}
+
+/* General Links */
+a {
+  color: #2563eb;
+  text-decoration: underline;
+}
+
+a:hover {
+  color: #1d4ed8;
+}
+
+/* Content Lists (Key Focus Areas) */
+main section ul {
+  padding-left: 22px;
+}
+
+main section li {
+  margin-bottom: 8px;
+}
+
+/* =========================================
+   3. Images & Figures
+   ========================================= */
+figure {
+  margin-top: 16px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  display: block;
+}
+
+figcaption {
+  font-size: 0.9rem;
+  color: #64748b;
+  margin-top: 8px;
+  font-style: italic;
+}
+
+/* =========================================
+   4. Buttons & Required Product Selectors
+   ========================================= */
+
+/* Base Button Styling */
+button {
+  background-color: #2563eb;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 18px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Target ALL products */
+#products article {
+  background-color: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 18px;
+  margin-bottom: 16px;
+}
+
+/* Target product titles (direct child selector) */
+#products article > h3 {
+  color: #0f172a;
+  letter-spacing: 0.02em;
+}
+
+/* Target title first letters (pseudo-element) */
+#products article > h3::first-letter {
+  color: #2563eb;
+  font-size: 1.65rem;
+  font-weight: 800;
+}
+
+/* Target product prices */
+#products .price {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #059669;
+  margin-bottom: 8px;
+}
+
+/* Target the featured product */
+#products article.featured {
+  background-color: #eff6ff;
+  border: 2px solid #2563eb;
+}
+
+/* Target the featured product's button */
+#products article.featured button {
+  background-color: #1d4ed8;
+}
+
+/* Target hovered buttons (only active/non-disabled ones) */
+#products button:hover:not(:disabled) {
+  background-color: #0f172a;
+}
+
+/* Target the disabled button */
+#products button:disabled {
+  background-color: #94a3b8;
+  color: #f1f5f9;
+  cursor: not-allowed;
+  opacity: 0.75;
+}
+
+/* Target first and last product items */
+#products article:first-of-type {
+  /* box-shadow: 0 4px 12px rgba(37, 99, 235, 0.14); */
+}
+
+#products article:last-of-type {
+  border-style: dashed;
+  margin-bottom: 0;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  color: #64748b;
+  font-size: 0.9rem;
+  padding-top: 12px;
+  border-top: 1px solid #e2e8f0;
+}
